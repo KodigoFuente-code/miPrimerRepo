@@ -30,7 +30,7 @@ Este proyecto se desarrolló usando varias ramas para practicar el flujo de trab
 
 ## 🔗 URL pública del proyecto
 
-> Reemplazar con la URL real tras publicar: `https://github.com/KodigoFuente-code/miPrimerRepo`
+> https://github.com/KodigoFuente-code/miPrimerRepo
 
 ## 👤 Autor
 
